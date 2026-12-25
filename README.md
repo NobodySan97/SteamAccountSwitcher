@@ -2,6 +2,7 @@
 
 [![Build](https://github.com/NobodySan97/SteamAccountSwitcher/actions/workflows/build.yml/badge.svg)](https://github.com/NobodySan97/SteamAccountSwitcher/actions/workflows/build.yml)
 [![Release](https://img.shields.io/github/v/release/NobodySan97/SteamAccountSwitcher)](https://github.com/NobodySan97/SteamAccountSwitcher/releases)
+[![Downloads](https://img.shields.io/github/downloads/NobodySan97/SteamAccountSwitcher/total)](https://github.com/NobodySan97/SteamAccountSwitcher/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 A lightweight, portable Windows utility that automatically detects your installed Steam games and saved Steam accounts, lets you assign an account per game, and creates smart Desktop shortcuts that switch accounts automatically before launching.
