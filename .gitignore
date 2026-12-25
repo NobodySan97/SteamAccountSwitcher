@@ -1,0 +1,23 @@
+# Compiled binaries & build outputs
+*.exe
+*.pdb
+*.dll
+*.tmp
+*.tmp.*
+
+# Local runtime state & personal Steam backups
+config.json
+config.json.bak
+config.json.corrupt.*
+app.log
+app.log.old
+backup_vdf/
+backup_url/
+icons/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.vs/
